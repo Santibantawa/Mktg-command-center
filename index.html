@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marketing Command Center</title>
+  <meta name="claude:search" content="An interactive marketing command center for a staffing and technology consulting company. Users browse sourced industry research, generate 25-part campaign strategies, draft content, plan target accounts, design automations, manage campaign tasks on a calendar and explore a sample revenue dashboard. It looks like an enterprise SaaS dashboard with a dark left navigation.">
+  <link rel="stylesheet" href="css/app.css?v=mxipq5ye">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111827'/%3E%3Cpath d='M9 22V14M16 22V9M23 22v-5' stroke='%236366f1' stroke-width='3.2' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="logo-mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="34" height="34"><rect width="32" height="32" rx="8" fill="#6366f1"/><path d="M9 22V14M16 22V9M23 22v-5" stroke="#fff" stroke-width="3.2" stroke-linecap="round" fill="none"/></svg></div><div class="brand-sub"><b>Marketing</b><br>Command Center</div></div>
+      <nav id="nav">
+        <a href="#/overview" data-route="overview"><span class="ic">◧</span>Overview</a>
+        <div class="nav-g">Intelligence</div>
+        <a href="#/research" data-route="research"><span class="ic">◎</span>Market Intelligence</a>
+        <a href="#/abm" data-route="abm"><span class="ic">◉</span>ABM Intelligence</a>
+        <a href="#/innovation" data-route="innovation"><span class="ic">✧</span>Innovation Lab</a>
+        <div class="nav-g">Marketing</div>
+        <a href="#/planner" data-route="planner"><span class="ic">✦</span>Campaigns</a>
+        <a href="#/content" data-route="content"><span class="ic">✎</span>Content Studio</a>
+        <a href="#/emails" data-route="emails"><span class="ic">✉</span>Marketing Email</a>
+        <a href="#/forms" data-route="forms"><span class="ic">☰</span>Forms</a>
+        <a href="#/automation" data-route="automation"><span class="ic">⇄</span>Workflows</a>
+        <div class="nav-g">CRM</div>
+        <a href="#/contacts" data-route="contacts"><span class="ic">☺</span>Contacts</a>
+        <a href="#/lists" data-route="lists"><span class="ic">≡</span>Lists</a>
+        <a href="#/scoring" data-route="scoring"><span class="ic">★</span>Lead Scoring</a>
+        <a href="#/deals" data-route="deals"><span class="ic">▥</span>Deals Pipeline</a>
+        <div class="nav-g">Operations & reporting</div>
+        <a href="#/projects" data-route="projects"><span class="ic">▦</span>Project Manager</a>
+        <a href="#/analytics" data-route="analytics"><span class="ic">▲</span>Revenue Analytics</a>
+        <a href="#/settings" data-route="settings"><span class="ic">⚙</span>Settings</a>
+      </nav>
+      <div class="sidebar-foot" id="modeBadge"></div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+        <h1 id="pageTitle">Overview</h1>
+        <div class="top-right">
+          <a class="pill-btn" href="#/planner">New campaign <span class="arr">→</span></a><form id="globalSearch" class="search"><input type="search" placeholder="Search intelligence… e.g. IT staffing" aria-label="Search market intelligence"></form><button class="icon-btn bell" id="bell" aria-label="Notifications"></button><button class="user-chip" id="userChip" aria-label="Your profile"></button>
+        </div>
+      </header>
+      <main id="view" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true"><div class="modal-card"><button class="icon-btn modal-x" aria-label="Close">✕</button><div id="modalBody"></div></div></div>
+  <script type="module" src="js/app.js?v=mxipq5ye"></script>
+</body>
+</html>
